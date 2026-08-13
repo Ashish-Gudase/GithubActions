@@ -16,5 +16,5 @@ jobs:
    runs-on: ubuntu-latest
 
    steps: 
-     -name: "This step will print hello world inside the runner"
-      run: echo "Hello world"
+     - name: "This step will print hello world inside the runner"
+       run: echo "Hello world"
