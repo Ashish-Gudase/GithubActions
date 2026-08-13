@@ -1,0 +1,20 @@
+# This indicates the name of the GitHub action workflow
+name: "My first pipeline Hello world"
+
+# Creating trigger for push on main
+on: 
+ push:
+   branches:
+     - main
+
+# Creating jobs 
+
+jobs:
+ #defining job 
+ print_hello_world:
+
+   runs-on: ubuntu-latest
+
+   steps: 
+     -name: "This step will print hello world inside the runner"
+      run: echo Hello world
